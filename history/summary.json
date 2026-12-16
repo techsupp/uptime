@@ -387,11 +387,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/corp.benefitsystems.pl.ico",
     "slug": "corp-benefit-systems-pl",
     "status": "down",
-    "uptime": "80.36%",
+    "uptime": "80.35%",
     "uptimeDay": "73.69%",
     "uptimeWeek": "27.17%",
     "uptimeMonth": "19.21%",
-    "uptimeYear": "54.09%",
+    "uptimeYear": "54.08%",
     "time": 473,
     "timeDay": 608,
     "timeWeek": 287,
@@ -580,7 +580,7 @@
       "2026-12-15": 980,
       "2026-12-14": 1440,
       "2026-12-13": 971,
-      "2026-12-16": 1
+      "2026-12-16": 29
     }
   },
   {
@@ -819,7 +819,7 @@
       "2026-12-15": 980,
       "2026-12-14": 1440,
       "2026-12-13": 971,
-      "2026-12-16": 1
+      "2026-12-16": 29
     }
   },
   {
@@ -831,7 +831,7 @@
     "uptime": "84.41%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "53.67%",
+    "uptimeMonth": "53.73%",
     "uptimeYear": "36.43%",
     "time": 586,
     "timeDay": 267,
