@@ -40,7 +40,7 @@
     "time": 1669,
     "timeDay": 2089,
     "timeWeek": 1458,
-    "timeMonth": 1504,
+    "timeMonth": 1502,
     "timeYear": 1557,
     "dailyMinutesDown": {
       "2026-06-02": 453,
@@ -67,7 +67,7 @@
     "time": 1386,
     "timeDay": 1734,
     "timeWeek": 1153,
-    "timeMonth": 1162,
+    "timeMonth": 1161,
     "timeYear": 986,
     "dailyMinutesDown": {
       "2026-06-07": 260,
@@ -230,7 +230,7 @@
     "time": 920,
     "timeDay": 1598,
     "timeWeek": 1120,
-    "timeMonth": 1136,
+    "timeMonth": 1139,
     "timeYear": 768,
     "dailyMinutesDown": {
       "2026-06-07": 260,
@@ -385,15 +385,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/corp.benefitsystems.pl.ico",
     "slug": "corp-benefit-systems-pl",
     "status": "down",
-    "uptime": "79.62%",
+    "uptime": "79.61%",
     "uptimeDay": "38.99%",
     "uptimeWeek": "10.61%",
     "uptimeMonth": "12.15%",
-    "uptimeYear": "51.54%",
+    "uptimeYear": "51.53%",
     "time": 468,
     "timeDay": 977,
     "timeWeek": 583,
-    "timeMonth": 416,
+    "timeMonth": 423,
     "timeYear": 418,
     "dailyMinutesDown": {
       "2026-06-22": 297,
@@ -588,7 +588,7 @@
       "2026-12-27": 1353,
       "2026-12-30": 816,
       "2026-12-29": 1440,
-      "2026-12-31": 119
+      "2026-12-31": 174
     }
   },
   {
@@ -605,7 +605,7 @@
     "time": 126,
     "timeDay": 90,
     "timeWeek": 54,
-    "timeMonth": 71,
+    "timeMonth": 72,
     "timeYear": 93,
     "dailyMinutesDown": {}
   },
@@ -637,11 +637,11 @@
     "uptimeDay": "39.02%",
     "uptimeWeek": "10.61%",
     "uptimeMonth": "12.16%",
-    "uptimeYear": "51.43%",
+    "uptimeYear": "51.42%",
     "time": 412,
     "timeDay": 354,
     "timeWeek": 1618,
-    "timeMonth": 595,
+    "timeMonth": 605,
     "timeYear": 351,
     "dailyMinutesDown": {
       "2026-06-22": 633,
@@ -836,7 +836,7 @@
       "2026-12-27": 1353,
       "2026-12-30": 817,
       "2026-12-29": 1440,
-      "2026-12-31": 119
+      "2026-12-31": 174
     }
   },
   {
@@ -848,12 +848,12 @@
     "uptime": "84.56%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.77%",
+    "uptimeMonth": "98.89%",
     "uptimeYear": "36.44%",
     "time": 420,
     "timeDay": 402,
     "timeWeek": 367,
-    "timeMonth": 335,
+    "timeMonth": 344,
     "timeYear": 427,
     "dailyMinutesDown": {
       "2026-01-01": 201,
@@ -1161,7 +1161,7 @@
     "time": 810,
     "timeDay": 836,
     "timeWeek": 829,
-    "timeMonth": 795,
+    "timeMonth": 803,
     "timeYear": 774,
     "dailyMinutesDown": {
       "2026-05-05": 194,
@@ -1191,7 +1191,7 @@
     "time": 2025,
     "timeDay": 2098,
     "timeWeek": 1774,
-    "timeMonth": 1842,
+    "timeMonth": 1848,
     "timeYear": 1971,
     "dailyMinutesDown": {
       "2026-03-24": 103
