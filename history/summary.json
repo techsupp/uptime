@@ -13,7 +13,7 @@
     "time": 627,
     "timeDay": 230,
     "timeWeek": 135,
-    "timeMonth": 128,
+    "timeMonth": 124,
     "timeYear": 366,
     "dailyMinutesDown": {
       "2026-02-04": 40,
@@ -40,7 +40,7 @@
     "time": 1668,
     "timeDay": 1583,
     "timeWeek": 1498,
-    "timeMonth": 1505,
+    "timeMonth": 1503,
     "timeYear": 1557,
     "dailyMinutesDown": {
       "2026-06-02": 453,
@@ -67,7 +67,7 @@
     "time": 1383,
     "timeDay": 1121,
     "timeWeek": 1176,
-    "timeMonth": 1160,
+    "timeMonth": 1157,
     "timeYear": 983,
     "dailyMinutesDown": {
       "2026-06-07": 260,
@@ -222,7 +222,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.benefitsystems.pl.ico",
     "slug": "www-benefit-systems-pl",
     "status": "up",
-    "uptime": "84.89%",
+    "uptime": "84.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -230,7 +230,7 @@
     "time": 919,
     "timeDay": 894,
     "timeWeek": 1098,
-    "timeMonth": 1131,
+    "timeMonth": 1133,
     "timeYear": 767,
     "dailyMinutesDown": {
       "2026-06-07": 260,
@@ -385,15 +385,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/corp.benefitsystems.pl.ico",
     "slug": "corp-benefit-systems-pl",
     "status": "down",
-    "uptime": "79.52%",
+    "uptime": "79.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "10.61%",
     "uptimeMonth": "12.15%",
-    "uptimeYear": "51.25%",
+    "uptimeYear": "51.08%",
     "time": 467,
     "timeDay": 13,
     "timeWeek": 583,
-    "timeMonth": 415,
+    "timeMonth": 423,
     "timeYear": 417,
     "dailyMinutesDown": {
       "2026-06-22": 297,
@@ -589,7 +589,7 @@
       "2026-12-30": 816,
       "2026-12-29": 1440,
       "2026-12-31": 1361,
-      "2027-01-01": 271
+      "2027-01-01": 1142
     }
   },
   {
@@ -606,7 +606,7 @@
     "time": 126,
     "timeDay": 41,
     "timeWeek": 55,
-    "timeMonth": 71,
+    "timeMonth": 73,
     "timeYear": 92,
     "dailyMinutesDown": {}
   },
@@ -624,7 +624,7 @@
     "time": 527,
     "timeDay": 473,
     "timeWeek": 501,
-    "timeMonth": 496,
+    "timeMonth": 494,
     "timeYear": 515,
     "dailyMinutesDown": {}
   },
@@ -634,15 +634,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/yes2move.com.ico",
     "slug": "yes2-move-com",
     "status": "down",
-    "uptime": "88.14%",
+    "uptime": "88.11%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "10.61%",
     "uptimeMonth": "12.16%",
-    "uptimeYear": "51.15%",
+    "uptimeYear": "50.98%",
     "time": 412,
     "timeDay": 13,
     "timeWeek": 1618,
-    "timeMonth": 594,
+    "timeMonth": 605,
     "timeYear": 350,
     "dailyMinutesDown": {
       "2026-06-22": 633,
@@ -838,7 +838,7 @@
       "2026-12-30": 817,
       "2026-12-29": 1440,
       "2026-12-31": 1361,
-      "2027-01-01": 271
+      "2027-01-01": 1142
     }
   },
   {
@@ -847,16 +847,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/mybenefit.pl.ico",
     "slug": "my-benefit-pl",
     "status": "up",
-    "uptime": "84.57%",
+    "uptime": "84.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "36.48%",
+    "uptimeYear": "36.50%",
     "time": 421,
     "timeDay": 635,
     "timeWeek": 401,
     "timeMonth": 354,
-    "timeYear": 422,
+    "timeYear": 424,
     "dailyMinutesDown": {
       "2026-01-02": 203,
       "2026-01-03": 273,
@@ -1136,7 +1136,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/sklep.yes2move.com.ico",
     "slug": "sklep-y2-m",
     "status": "down",
-    "uptime": "83.49%",
+    "uptime": "83.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -1153,17 +1153,17 @@
     "url": "https://Onet.pl",
     "icon": "https://icons.duckduckgo.com/ip3/onet.pl.ico",
     "slug": "onet-pl",
-    "status": "up",
+    "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.52%",
-    "time": 809,
-    "timeDay": 555,
-    "timeWeek": 839,
-    "timeMonth": 795,
-    "timeYear": 774,
+    "time": 807,
+    "timeDay": 428,
+    "timeWeek": 772,
+    "timeMonth": 777,
+    "timeYear": 773,
     "dailyMinutesDown": {
       "2026-05-05": 194,
       "2026-06-02": 453,
@@ -1175,7 +1175,8 @@
       "2026-06-13": 374,
       "2026-06-17": 94,
       "2026-09-01": 45,
-      "2026-10-06": 50
+      "2026-10-06": 50,
+      "2027-01-01": 1
     }
   },
   {
@@ -1192,7 +1193,7 @@
     "time": 2024,
     "timeDay": 1532,
     "timeWeek": 1805,
-    "timeMonth": 1838,
+    "timeMonth": 1827,
     "timeYear": 1970,
     "dailyMinutesDown": {
       "2026-03-24": 103
